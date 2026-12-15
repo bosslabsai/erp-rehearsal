@@ -1,0 +1,7 @@
+version: 1
+frappe: v16.56.0
+erpnext: v16.55.0
+hrms: v16.53.2
+site: erp-rehearsal.bosslabs.sh
+scheduler: false
+apps: []
